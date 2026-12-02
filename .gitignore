@@ -1,0 +1,16 @@
+# Binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage and profiling
+coverage.txt
+*.prof
+
+# Local workspace / OS files
+.DS_Store
+Thumbs.db
